@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Simon Park</title>
+<link>https://parksb.github.io/en/</link>
+<atom:link href="https://parksb.github.io/en/feed.xml" rel="self" type="application/rss+xml" />
+<description>Simon Park is a software engineer based in South Korea. He became an engineer out of a belief that well-designed systems solve problems better than any one person’s brilliance.</description>
+<language>en-us</language>
+<lastBuildDate>Thu, 17 Dec 2026 12:06:48 GMT</lastBuildDate>
+<item>
+<title>What makes software development engineering</title>
+<link>https://parksb.github.io/en/article/44.html</link>
+<guid>https://parksb.github.io/en/article/44.html</guid>
+<description>People who make software go by many names. Developer is the most common, while programmer sounds neutral and a little traditional.</description>
+<pubDate>Mon, 28 Sep 2026 14:54:09 GMT</pubDate>
+</item>
+<item>
+<title>Why has the web become so complex?</title>
+<link>https://parksb.github.io/en/article/43.html</link>
+<guid>https://parksb.github.io/en/article/43.html</guid>
+<description>We once lived through the early-2000s line that even kids could make their own homepages, but web development today has become so difficult that the old...</description>
+<pubDate>Thu, 17 Jul 2025 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Turning smartphones into motion controllers for PCs</title>
+<link>https://parksb.github.io/en/article/42.html</link>
+<guid>https://parksb.github.io/en/article/42.html</guid>
+<description>As the number of devices a single user owns keeps growing, so does the desire to tie them together more organically.</description>
+<pubDate>Tue, 23 Jan 2024 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Reviving a 15-year-old netbook with Arch Linux</title>
+<link>https://parksb.github.io/en/article/41.html</link>
+<guid>https://parksb.github.io/en/article/41.html</guid>
+<description>I still have a netbook I bought back in 2009. The ASUS Eee PC 1000HE has an Intel Atom N280 and 1GB of DDR2 RAM.</description>
+<pubDate>Tue, 12 Sep 2023 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>Making the case for functional programming</title>
+<link>https://parksb.github.io/en/article/40.html</link>
+<guid>https://parksb.github.io/en/article/40.html</guid>
+<description>Functional programming is clearly mainstream now. Many programming languages have already adopted its core ideas, and companies like Greenlabs are...</description>
+<pubDate>Mon, 21 Nov 2022 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>How railway timetables became Unix time</title>
+<link>https://parksb.github.io/en/article/39.html</link>
+<guid>https://parksb.github.io/en/article/39.html</guid>
+<description>Dealing with time in computer science is a fairly grueling task. Software engineers suffer in particular from the gap between the time systems we...</description>
+<pubDate>Tue, 22 Feb 2022 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>A very concrete explanation of how the internet works</title>
+<link>https://parksb.github.io/en/article/36.html</link>
+<guid>https://parksb.github.io/en/article/36.html</guid>
+<description>This article walks through what happens when a laptop on a campus network connects to Google (www.google.com).</description>
+<pubDate>Mon, 27 Jan 2020 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>But yak shaving is fun</title>
+<link>https://parksb.github.io/en/article/32.html</link>
+<guid>https://parksb.github.io/en/article/32.html</guid>
+<description>This blog doesn’t use a static site generator or framework like Jekyll, Hugo, or Gatsby.</description>
+<pubDate>Wed, 31 Jul 2019 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>A very concrete explanation of how CPU security vulnerabilities are exploited</title>
+<link>https://parksb.github.io/en/article/31.html</link>
+<guid>https://parksb.github.io/en/article/31.html</guid>
+<description>Last May, a new security vulnerability in Intel CPUs was reported. Called MDS (Microarchitectural Data Sampling), this vulnerability differs from the...</description>
+<pubDate>Sun, 02 Jun 2019 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>A very concrete explanation of how a cache works</title>
+<link>https://parksb.github.io/en/article/29.html</link>
+<guid>https://parksb.github.io/en/article/29.html</guid>
+<description>As technology has advanced, processor speed has risen quickly, but memory speed hasn’t kept up.</description>
+<pubDate>Sat, 30 Mar 2019 00:00:00 GMT</pubDate>
+</item>
+<item>
+<title>A very concrete explanation of how computers read code</title>
+<link>https://parksb.github.io/en/article/25.html</link>
+<guid>https://parksb.github.io/en/article/25.html</guid>
+<description>Last semester, while studying Operating Systems, I got curious about how things work at a lower level.</description>
+<pubDate>Tue, 16 Oct 2018 00:00:00 GMT</pubDate>
+</item>
+</channel>
+</rss>

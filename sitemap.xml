@@ -1,62 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-<url><loc>https://parksb.github.io/</loc><lastmod>2026-10-25</lastmod></url>
-<url><loc>https://parksb.github.io/article/44.html</loc><lastmod>2026-10-25</lastmod></url>
-<url><loc>https://parksb.github.io/article/43.html</loc><lastmod>2026-06-26</lastmod></url>
-<url><loc>https://parksb.github.io/article/42.html</loc><lastmod>2026-06-26</lastmod></url>
-<url><loc>https://parksb.github.io/article/41.html</loc><lastmod>2026-09-27</lastmod></url>
-<url><loc>https://parksb.github.io/article/40.html</loc><lastmod>2026-07-11</lastmod></url>
-<url><loc>https://parksb.github.io/article/39.html</loc><lastmod>2026-06-13</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+<url><loc>https://parksb.github.io/</loc><lastmod>2026-12-15</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://parksb.github.io/" /><xhtml:link rel="alternate" hreflang="en" href="https://parksb.github.io/en/" /><xhtml:link rel="alternate" hreflang="x-default" href="https://parksb.github.io/" /></url>
+<url><loc>https://parksb.github.io/article/44.html</loc><lastmod>2026-10-25</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://parksb.github.io/article/44.html" /><xhtml:link rel="alternate" hreflang="en" href="https://parksb.github.io/en/article/44.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://parksb.github.io/article/44.html" /></url>
+<url><loc>https://parksb.github.io/article/43.html</loc><lastmod>2026-06-26</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://parksb.github.io/article/43.html" /><xhtml:link rel="alternate" hreflang="en" href="https://parksb.github.io/en/article/43.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://parksb.github.io/article/43.html" /></url>
+<url><loc>https://parksb.github.io/article/42.html</loc><lastmod>2026-06-26</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://parksb.github.io/article/42.html" /><xhtml:link rel="alternate" hreflang="en" href="https://parksb.github.io/en/article/42.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://parksb.github.io/article/42.html" /></url>
+<url><loc>https://parksb.github.io/article/41.html</loc><lastmod>2026-12-17</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://parksb.github.io/article/41.html" /><xhtml:link rel="alternate" hreflang="en" href="https://parksb.github.io/en/article/41.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://parksb.github.io/article/41.html" /></url>
+<url><loc>https://parksb.github.io/article/40.html</loc><lastmod>2026-07-11</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://parksb.github.io/article/40.html" /><xhtml:link rel="alternate" hreflang="en" href="https://parksb.github.io/en/article/40.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://parksb.github.io/article/40.html" /></url>
+<url><loc>https://parksb.github.io/article/39.html</loc><lastmod>2026-06-13</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://parksb.github.io/article/39.html" /><xhtml:link rel="alternate" hreflang="en" href="https://parksb.github.io/en/article/39.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://parksb.github.io/article/39.html" /></url>
 <url><loc>https://parksb.github.io/article/38.html</loc><lastmod>2026-03-24</lastmod></url>
 <url><loc>https://parksb.github.io/article/37.html</loc><lastmod>2026-03-24</lastmod></url>
-<url><loc>https://parksb.github.io/article/36.html</loc><lastmod>2026-07-04</lastmod></url>
-<url><loc>https://parksb.github.io/article/35.html</loc><lastmod>2026-03-24</lastmod></url>
+<url><loc>https://parksb.github.io/article/36.html</loc><lastmod>2026-12-17</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://parksb.github.io/article/36.html" /><xhtml:link rel="alternate" hreflang="en" href="https://parksb.github.io/en/article/36.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://parksb.github.io/article/36.html" /></url>
+<url><loc>https://parksb.github.io/article/35.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://parksb.github.io/article/34.html</loc><lastmod>2026-03-24</lastmod></url>
-<url><loc>https://parksb.github.io/article/32.html</loc><lastmod>2026-09-27</lastmod></url>
-<url><loc>https://parksb.github.io/article/31.html</loc><lastmod>2026-07-23</lastmod></url>
-<url><loc>https://parksb.github.io/article/29.html</loc><lastmod>2026-07-21</lastmod></url>
-<url><loc>https://parksb.github.io/article/25.html</loc><lastmod>2026-08-02</lastmod></url>
+<url><loc>https://parksb.github.io/article/32.html</loc><lastmod>2026-09-27</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://parksb.github.io/article/32.html" /><xhtml:link rel="alternate" hreflang="en" href="https://parksb.github.io/en/article/32.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://parksb.github.io/article/32.html" /></url>
+<url><loc>https://parksb.github.io/article/31.html</loc><lastmod>2026-12-17</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://parksb.github.io/article/31.html" /><xhtml:link rel="alternate" hreflang="en" href="https://parksb.github.io/en/article/31.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://parksb.github.io/article/31.html" /></url>
+<url><loc>https://parksb.github.io/article/29.html</loc><lastmod>2026-12-17</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://parksb.github.io/article/29.html" /><xhtml:link rel="alternate" hreflang="en" href="https://parksb.github.io/en/article/29.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://parksb.github.io/article/29.html" /></url>
+<url><loc>https://parksb.github.io/article/25.html</loc><lastmod>2026-12-17</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://parksb.github.io/article/25.html" /><xhtml:link rel="alternate" hreflang="en" href="https://parksb.github.io/en/article/25.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://parksb.github.io/article/25.html" /></url>
 <url><loc>https://parksb.github.io/article/33.html</loc><lastmod>2026-03-24</lastmod></url>
 <url><loc>https://parksb.github.io/article/30.html</loc><lastmod>2026-03-24</lastmod></url>
-<url><loc>https://parksb.github.io/article/28.html</loc><lastmod>2026-03-24</lastmod></url>
+<url><loc>https://parksb.github.io/article/28.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://parksb.github.io/article/26.html</loc><lastmod>2026-03-24</lastmod></url>
-<url><loc>https://parksb.github.io/article/24.html</loc><lastmod>2026-03-24</lastmod></url>
-<url><loc>https://parksb.github.io/article/23.html</loc><lastmod>2026-03-24</lastmod></url>
+<url><loc>https://parksb.github.io/article/24.html</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://parksb.github.io/article/23.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://parksb.github.io/article/21.html</loc><lastmod>2026-03-24</lastmod></url>
-<url><loc>https://parksb.github.io/article/20.html</loc><lastmod>2026-03-24</lastmod></url>
+<url><loc>https://parksb.github.io/article/20.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://parksb.github.io/article/19.html</loc><lastmod>2026-03-24</lastmod></url>
 <url><loc>https://parksb.github.io/article/18.html</loc><lastmod>2026-03-24</lastmod></url>
 <url><loc>https://parksb.github.io/article/17.html</loc><lastmod>2026-03-24</lastmod></url>
-<url><loc>https://parksb.github.io/article/16.html</loc><lastmod>2026-03-24</lastmod></url>
-<url><loc>https://parksb.github.io/article/15.html</loc><lastmod>2026-03-24</lastmod></url>
+<url><loc>https://parksb.github.io/article/16.html</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://parksb.github.io/article/15.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://parksb.github.io/article/14.html</loc><lastmod>2026-03-24</lastmod></url>
 <url><loc>https://parksb.github.io/article/13.html</loc><lastmod>2026-03-24</lastmod></url>
-<url><loc>https://parksb.github.io/article/12.html</loc><lastmod>2026-03-25</lastmod></url>
-<url><loc>https://parksb.github.io/article/11.html</loc><lastmod>2026-03-25</lastmod></url>
+<url><loc>https://parksb.github.io/article/12.html</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://parksb.github.io/article/11.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://parksb.github.io/article/10.html</loc><lastmod>2026-03-25</lastmod></url>
 <url><loc>https://parksb.github.io/article/9.html</loc><lastmod>2026-03-25</lastmod></url>
 <url><loc>https://parksb.github.io/article/8.html</loc><lastmod>2026-03-25</lastmod></url>
-<url><loc>https://parksb.github.io/article/7.html</loc><lastmod>2026-03-25</lastmod></url>
-<url><loc>https://parksb.github.io/article/6.html</loc><lastmod>2026-03-25</lastmod></url>
-<url><loc>https://parksb.github.io/article/5.html</loc><lastmod>2026-03-25</lastmod></url>
+<url><loc>https://parksb.github.io/article/7.html</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://parksb.github.io/article/6.html</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://parksb.github.io/article/5.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://parksb.github.io/article/4.html</loc><lastmod>2026-03-24</lastmod></url>
-<url><loc>https://parksb.github.io/article/3.html</loc><lastmod>2026-03-24</lastmod></url>
+<url><loc>https://parksb.github.io/article/3.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://parksb.github.io/article/2.html</loc><lastmod>2026-03-24</lastmod></url>
 <url><loc>https://parksb.github.io/article/1.html</loc><lastmod>2026-03-24</lastmod></url>
-<url><loc>https://parksb.github.io/article/0.html</loc><lastmod>2026-03-24</lastmod></url>
+<url><loc>https://parksb.github.io/article/0.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://parksb.github.io/work/8.html</loc><lastmod>2026-03-26</lastmod></url>
 <url><loc>https://parksb.github.io/work/7.html</loc><lastmod>2026-03-26</lastmod></url>
 <url><loc>https://parksb.github.io/work/4.html</loc><lastmod>2026-03-26</lastmod></url>
-<url><loc>https://parksb.github.io/en/index.html</loc><lastmod>2026-10-25</lastmod></url>
-<url><loc>https://parksb.github.io/en/article/44.html</loc><lastmod>2026-10-25</lastmod></url>
-<url><loc>https://parksb.github.io/en/article/43.html</loc><lastmod>2026-06-26</lastmod></url>
-<url><loc>https://parksb.github.io/en/article/42.html</loc><lastmod>2026-06-27</lastmod></url>
-<url><loc>https://parksb.github.io/en/article/41.html</loc><lastmod>2026-09-27</lastmod></url>
-<url><loc>https://parksb.github.io/en/article/40.html</loc><lastmod>2026-08-02</lastmod></url>
-<url><loc>https://parksb.github.io/en/article/39.html</loc><lastmod>2026-06-13</lastmod></url>
-<url><loc>https://parksb.github.io/en/article/36.html</loc><lastmod>2026-07-23</lastmod></url>
-<url><loc>https://parksb.github.io/en/article/32.html</loc><lastmod>2026-09-27</lastmod></url>
-<url><loc>https://parksb.github.io/en/article/31.html</loc><lastmod>2026-07-24</lastmod></url>
-<url><loc>https://parksb.github.io/en/article/29.html</loc><lastmod>2026-07-21</lastmod></url>
-<url><loc>https://parksb.github.io/en/article/25.html</loc><lastmod>2026-08-02</lastmod></url>
+<url><loc>https://parksb.github.io/en/</loc><lastmod>2026-12-15</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://parksb.github.io/" /><xhtml:link rel="alternate" hreflang="en" href="https://parksb.github.io/en/" /><xhtml:link rel="alternate" hreflang="x-default" href="https://parksb.github.io/" /></url>
+<url><loc>https://parksb.github.io/en/article/44.html</loc><lastmod>2026-10-25</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://parksb.github.io/article/44.html" /><xhtml:link rel="alternate" hreflang="en" href="https://parksb.github.io/en/article/44.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://parksb.github.io/article/44.html" /></url>
+<url><loc>https://parksb.github.io/en/article/43.html</loc><lastmod>2026-06-26</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://parksb.github.io/article/43.html" /><xhtml:link rel="alternate" hreflang="en" href="https://parksb.github.io/en/article/43.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://parksb.github.io/article/43.html" /></url>
+<url><loc>https://parksb.github.io/en/article/42.html</loc><lastmod>2026-06-27</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://parksb.github.io/article/42.html" /><xhtml:link rel="alternate" hreflang="en" href="https://parksb.github.io/en/article/42.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://parksb.github.io/article/42.html" /></url>
+<url><loc>https://parksb.github.io/en/article/41.html</loc><lastmod>2026-12-17</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://parksb.github.io/article/41.html" /><xhtml:link rel="alternate" hreflang="en" href="https://parksb.github.io/en/article/41.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://parksb.github.io/article/41.html" /></url>
+<url><loc>https://parksb.github.io/en/article/40.html</loc><lastmod>2026-08-02</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://parksb.github.io/article/40.html" /><xhtml:link rel="alternate" hreflang="en" href="https://parksb.github.io/en/article/40.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://parksb.github.io/article/40.html" /></url>
+<url><loc>https://parksb.github.io/en/article/39.html</loc><lastmod>2026-06-13</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://parksb.github.io/article/39.html" /><xhtml:link rel="alternate" hreflang="en" href="https://parksb.github.io/en/article/39.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://parksb.github.io/article/39.html" /></url>
+<url><loc>https://parksb.github.io/en/article/36.html</loc><lastmod>2026-12-17</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://parksb.github.io/article/36.html" /><xhtml:link rel="alternate" hreflang="en" href="https://parksb.github.io/en/article/36.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://parksb.github.io/article/36.html" /></url>
+<url><loc>https://parksb.github.io/en/article/32.html</loc><lastmod>2026-09-27</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://parksb.github.io/article/32.html" /><xhtml:link rel="alternate" hreflang="en" href="https://parksb.github.io/en/article/32.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://parksb.github.io/article/32.html" /></url>
+<url><loc>https://parksb.github.io/en/article/31.html</loc><lastmod>2026-12-17</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://parksb.github.io/article/31.html" /><xhtml:link rel="alternate" hreflang="en" href="https://parksb.github.io/en/article/31.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://parksb.github.io/article/31.html" /></url>
+<url><loc>https://parksb.github.io/en/article/29.html</loc><lastmod>2026-12-17</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://parksb.github.io/article/29.html" /><xhtml:link rel="alternate" hreflang="en" href="https://parksb.github.io/en/article/29.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://parksb.github.io/article/29.html" /></url>
+<url><loc>https://parksb.github.io/en/article/25.html</loc><lastmod>2026-12-17</lastmod><xhtml:link rel="alternate" hreflang="ko" href="https://parksb.github.io/article/25.html" /><xhtml:link rel="alternate" hreflang="en" href="https://parksb.github.io/en/article/25.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://parksb.github.io/article/25.html" /></url>
 </urlset>
