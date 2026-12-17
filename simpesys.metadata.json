@@ -1,10 +1,10 @@
 {
   "index": {
     "createdAt": "2026-03-21T09:15:57.354Z",
-    "updatedAt": "2026-10-24T16:22:58.03852002Z",
-    "contentHash": "12f526a34ee7cc5ab49047ce0b662fce40882200",
-    "previousContentHash": "7626cf295fa242951c3048da630e90ba10c68b97",
-    "previousUpdatedAt": "2026-09-28T15:01:21.124978027Z"
+    "updatedAt": "2026-12-15T05:06:46.865540039Z",
+    "contentHash": "efcdc1ae5217581fb5f72b414e526a48b00cf4f8",
+    "previousContentHash": "92e8e6eca03aa114616c5476817acbdcc30bb5cf",
+    "previousUpdatedAt": "2026-12-15T05:02:18.34638501Z"
   },
   "article/43": {
     "createdAt": "2025-07-17T00:00:00Z",
@@ -323,10 +323,10 @@
   },
   "en/index": {
     "createdAt": "2026-06-13T11:33:10.737Z",
-    "updatedAt": "2026-10-24T16:22:58.057423096Z",
-    "contentHash": "7de72798725a834a935c9ebf3284ee5a06222e39",
-    "previousContentHash": "6f9496cb1559454ef353aa1d4ccaa7eb1b5a112b",
-    "previousUpdatedAt": "2026-09-28T15:01:47.076454102Z"
+    "updatedAt": "2026-12-15T05:06:46.887949951Z",
+    "contentHash": "c80a0dbb89857f06315f670848bd6d7da9c9ac28",
+    "previousContentHash": "7de72798725a834a935c9ebf3284ee5a06222e39",
+    "previousUpdatedAt": "2026-10-24T16:22:58.057423096Z"
   },
   "en/article/39": {
     "createdAt": "2022-02-22T00:00:00Z",

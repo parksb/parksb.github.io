@@ -220,10 +220,11 @@ KO [[en/index]]{EN}
 
 ### CONTRIBUTIONS
 
+- [open-telemetry/opentelemetry-browser#615 fix(instrumentation): measure merged Request body size when passing Request and init](https://github.com/open-telemetry/opentelemetry-browser/pull/615)
+- [open-telemetry/opentelemetry-js#7482 fix(instrumentation-fetch): measure body size of the merged Request when fetch() is called with Request and init](https://github.com/open-telemetry/opentelemetry-js/pull/7482)
 - [nodejs/node#62432 ERR_INTERNAL_ASSERTION when import() and require() load the same ESM dependency](https://github.com/nodejs/node/issues/62432)
 - [yarnpkg/berry#6935 Support escaping template variables in environment values](https://github.com/yarnpkg/berry/pull/6935)
 - [yarnpkg/berry#6930 Allow catalogs to work with descriptors without resolvers](https://github.com/yarnpkg/berry/pull/6930)
-- [yarnpkg/berry#6928 \[Bug?\]: Catalogs fail to resolve custom protocols from plugins using reduceDependency hook](https://github.com/yarnpkg/berry/issues/6928)
 - [webpro-nl/knip#1361 Support Yarn PnP](https://github.com/webpro-nl/knip/pull/1361)
 - [jsr-io/jsr#1296 GPL-3.0-or-later rejected as invalidLicense despite being a valid SPDX identifier](https://github.com/jsr-io/jsr/issues/1296)
 - [shikijs/textmate-grammars-themes#95 feat: add MIPS Assembly language](https://github.com/shikijs/textmate-grammars-themes/pull/95)
