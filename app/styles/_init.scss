@@ -227,7 +227,15 @@ a {
 header {
   width: fit-content;
 
-  > a {
+  > h1 {
+    margin: 0;
+    font-size: inherit;
+    font-weight: inherit;
+    line-height: inherit;
+  }
+
+  > a,
+  > h1 > a {
     font-size: 2rem;
     color: inherit;
     text-decoration: none;
