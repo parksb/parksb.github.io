@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>박성범 Simon Park</title>
+    <title>{{ pageTitle }}</title>
 
     <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
     <link rel="preload" href="/fonts/Pretendard-VF-Distilled.woff2" as="font" type="font/woff2" crossorigin />
@@ -13,22 +13,33 @@
     <link rel="alternate" hreflang="{{ alt.hreflang }}" href="{{ alt.href }}" />
     {{ /for }}
     <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
-    <link rel="alternate" type="application/rss+xml" title="Recently published articles" href="/feed.xml" />
+    <link rel="alternate" type="application/rss+xml" title="{{ feedTitle }}" href="{{ feedHref }}" />
 
     <meta name="theme-color" content="#F5F5F5" />
     <meta name="fediverse:creator" content="@parksb@silicon.moe" />
-    <meta name="description" content="박성범 Simon Park" />
+    <meta name="description" content="{{ description }}" />
 
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="{{ siteName }}" />
+    <meta property="og:locale" content="{{ ogLocale }}" />
+    {{ for altLocale of ogAlternateLocales }}
+    <meta property="og:locale:alternate" content="{{ altLocale }}" />
+    {{ /for }}
     <meta property="og:url" content="{{ url }}" />
-    <meta property="og:title" content="Simon Park" />
-    <meta property="og:image" content="https://og-image.parksb.vercel.app/api/parksb-github-io?title=%EB%B0%95%EC%84%B1%EB%B2%94%20Simon%20Park&subtitle=%E2%80%95%20parksb.github.io" />
-    <meta property="og:description" content="박성범 Simon Park" />
+    <meta property="og:title" content="{{ pageTitle }}" />
+    <meta property="og:image" content="{{ thumbnail }}" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:description" content="{{ description }}" />
 
-    <meta name="twitter:title" content="Simon Park" />
-    <meta name="twitter:image" content="https://og-image.parksb.vercel.app/api/parksb-github-io?title=%EB%B0%95%EC%84%B1%EB%B2%94%20Simon%20Park&subtitle=%E2%80%95%20parksb.github.io" />
-    <meta name="twitter:description" content="박성범 Simon Park" />
+    <meta name="twitter:title" content="{{ pageTitle }}" />
+    <meta name="twitter:image" content="{{ thumbnail }}" />
+    <meta name="twitter:description" content="{{ description }}" />
     <meta name="twitter:card" content="summary_large_image" />
+
+    {{ if jsonLd }}
+    <script type="application/ld+json">{{ jsonLd }}</script>
+    {{ /if }}
 
     <style data-template-styles></style>
   </head>

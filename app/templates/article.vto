@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{{title}}</title>
+    <title>{{pageTitle}}</title>
 
     <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
     <link rel="preload" href="/fonts/Pretendard-VF-Distilled.woff2" as="font" type="font/woff2" crossorigin />
@@ -22,39 +22,38 @@
     <link rel="alternate" hreflang="{{ alt.hreflang }}" href="{{ alt.href }}" />
     {{ /for }}
     <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
-    <link rel="alternate" type="application/rss+xml" title="Recently published articles" href="/feed.xml" />
+    <link rel="alternate" type="application/rss+xml" title="{{ feedTitle }}" href="{{ feedHref }}" />
 
     <meta name="theme-color" content="#F5F5F5" />
     <meta name="fediverse:creator" content="@parksb@silicon.moe" />
     <meta name="description" content="{{description}}" />
 
     <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="{{siteName}}" />
+    <meta property="og:locale" content="{{ogLocale}}" />
+    {{ for altLocale of ogAlternateLocales }}
+    <meta property="og:locale:alternate" content="{{altLocale}}" />
+    {{ /for }}
     <meta property="og:url" content="{{url}}" />
     <meta property="og:title" content="{{title}}" />
     <meta property="og:image" content="{{thumbnail}}" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta property="og:description" content="{{description}}" />
+    {{ if publishedTime }}
+    <meta property="article:published_time" content="{{publishedTime}}" />
+    {{ /if }}
+    {{ if modifiedTime }}
+    <meta property="article:modified_time" content="{{modifiedTime}}" />
+    {{ /if }}
 
     <meta name="twitter:title" content="{{title}}" />
     <meta name="twitter:image" content="{{thumbnail}}" />
     <meta name="twitter:description" content="{{description}}" />
     <meta name="twitter:card" content="summary_large_image" />
 
-    {{ if date }}
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "BlogPosting",
-      "headline": "{{title}}",
-      "datePublished": "{{date}}",
-      "author": {
-        "@type": "Person",
-        "name": "Simon Park",
-        "url": "https://parksb.github.io/"
-      },
-      "url": "{{url}}",
-      "inLanguage": "{{ lang }}"
-    }
-    </script>
+    {{ if jsonLd }}
+    <script type="application/ld+json">{{ jsonLd }}</script>
     {{ /if }}
 
     <style data-template-styles></style>
