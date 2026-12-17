@@ -8,6 +8,7 @@ import mdLazyImage from "markdown-it-image-lazy-loading";
 import type { RenderRule } from "markdown-it/renderer";
 import * as sass from "sass";
 import { feed, sitemap } from "./utils/metadata.ts";
+import { feedHrefOf, LOCALES, pathOf } from "./utils/i18n.ts";
 import { mapTemplate, render, Template } from "./utils/template.ts";
 import { logger } from "./utils/logger.ts";
 import { minifyHtml } from "./utils/minify.ts";
@@ -83,7 +84,7 @@ const simpesys = await new Simpesys({
       });
     },
     renderInternalLink: (key: string, label?: string) =>
-      `<a href="/${key}.html">${label ?? key}</a>`,
+      `<a href="${pathOf(key)}">${label ?? key}</a>`,
   },
 }).init({ syncMetadata: true, cache: { version: "v2", previous: cache } });
 
@@ -133,8 +134,15 @@ const buildSitemap = async (documents: DocumentDict) => {
 
 const buildFeed = async (documents: DocumentDict) => {
   // if (Deno.env.get("ENV") !== "production") return;
-  const content = feed(documents);
-  await Deno.writeTextFile(`${dirname}/../build/feed.xml`, content);
+  await Promise.all(
+    LOCALES.map(async (locale) => {
+      const content = feed(documents, locale);
+      await Deno.writeTextFile(
+        `${dirname}/../build${feedHrefOf(locale)}`,
+        content,
+      );
+    }),
+  );
 };
 
 const copyImages = async () => {

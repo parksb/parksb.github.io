@@ -7,8 +7,8 @@ interface Alternate {
 }
 
 export const DEFAULT_LOCALE = "ko";
-const LOCALES = ["ko", "en"] as const;
-type Locale = (typeof LOCALES)[number];
+export const LOCALES = ["ko", "en"] as const;
+export type Locale = (typeof LOCALES)[number];
 
 const prefixOf = (locale: Locale) =>
   locale === DEFAULT_LOCALE ? "" : `${locale}/`;
@@ -24,12 +24,28 @@ const baseKey = (key: string): string =>
 const localeKey = (base: string, locale: Locale): string =>
   `${prefixOf(locale)}${base}`;
 
-const pathOf = (key: string): string => key === "index" ? "/" : `/${key}.html`;
+export const pathOf = (key: string): string => {
+  if (key === "index") {
+    return "/";
+  }
+
+  if (key.endsWith("/index")) {
+    return `/${key.slice(0, -"index".length)}`;
+  }
+
+  return `/${key}.html`;
+};
 
 export const urlOf = (key: string): string => `${BASE_URL}${pathOf(key)}`;
 
 export const homeHrefOf = (key: string): string =>
   pathOf(localeKey("index", localeOf(key)));
+
+export const feedHrefOf = (locale: Locale): string =>
+  `/${prefixOf(locale)}feed.xml`;
+
+export const ogLocaleOf = (locale: Locale): string =>
+  locale === "ko" ? "ko_KR" : "en_US";
 
 export const alternatesOf = (document: Document): Alternate[] => {
   const lang = localeOf(document.filename);
