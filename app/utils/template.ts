@@ -91,6 +91,19 @@ const content = (document: Document) => {
     }
   }
 
+  // Ensure the first image in each page is not lazy-loaded (markdown-it plugin skip_count is shared across documents)
+  content = content.replace(/<img\b[^>]*>/, (imgTag, offset: number) => {
+    let updated = imgTag.replace(/\s+loading="lazy"/i, "");
+    if (
+      (template === Template.Article || template === Template.Work) &&
+      offset < 2000 &&
+      !/\bfetchpriority=/i.test(updated)
+    ) {
+      updated = updated.replace("<img", '<img fetchpriority="high"');
+    }
+    return updated;
+  });
+
   return content;
 };
 
