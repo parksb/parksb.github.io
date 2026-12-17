@@ -6,7 +6,11 @@
     <title>{{pageTitle}}</title>
 
     <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+    {{ if lang === "ko" }}
     <link rel="preload" href="/fonts/Pretendard-VF-Distilled.woff2" as="font" type="font/woff2" crossorigin />
+    {{ else }}
+    <link rel="preload" href="/fonts/PretendardEN-VF-Distilled.woff2" as="font" type="font/woff2" crossorigin />
+    {{ /if }}
 
     <link rel="canonical" href="{{url}}" />
     {{ for alt of alternates }}
